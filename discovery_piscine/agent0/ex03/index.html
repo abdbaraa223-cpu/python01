@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            
+            <h2>AI in the Lecture Hall: Balancing Convenience with Critical Thinking</h2>
+            <br>
+            <h3>Introduction</h3>
+            <p>Artificial‑intelligence tools—from conversational assistants that explain complex theories to summarizers that condense lengthy articles—are rapidly becoming part of everyday study routines. As campuses grapple with this shift, faculty and administrators are debating how to integrate the technology without compromising the development of independent, analytical minds.</p>
+            <br>
+            <h3>Benefits</h3>
+            <p>Proponents point out that AI can lower barriers to comprehension, especially in disciplines where dense jargon often stalls progress. When a student submits a difficult passage to a language model, the tool can rephrase concepts in plain language, offering a stepping stone toward deeper self‑directed inquiry. Moreover, AI‑driven summarization can help learners sift through the growing volume of scholarly literature, freeing time for synthesis rather than pure information gathering.</p>
+            <br>
+            <h3>Challenges</h3>
+            <p>Critics caution that reliance on instant explanations may erode the very problem‑solving skills university education aims to nurture. If a student bypasses the mental effort required to grapple with primary sources, the habit of critical evaluation could weaken. There is also a concern that AI outputs, while increasingly sophisticated, are not infallible; unnoticed errors or biased framings could subtly shape a learner’s understanding.</p>
+            <br>
+            <h3>Towards Responsible Use</h3>
+            <p>Many institutions are exploring policies that treat AI as an auxiliary resource rather than a substitute for original thought. Draft guidelines often recommend transparency—students should disclose when an AI tool has contributed to an assignment—and encourage educators to design assessments that prioritize original analysis over rote recall. Some faculty are experimenting with “AI‑augmented” assignments that require students to critique the model’s response, turning a potential shortcut into a learning exercise.</p>
+            <br>
+            <h3>Closing Quote</h3>
+            <blockquote><strong>Illustrative fictional example:</strong> “When I ask the chatbot to break down a statistical model, it gives me a clear overview, but I still have to work through the equations myself to make sure I truly understand the assumptions behind it.”</blockquote>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <h2><em>Artificial Intelligence in the Ivory Tower: Teaching Machines to Teach Students (Again)</em></h2>
+            <br>
+            <h3>Introduction</h3>
+            <p>University campuses are witnessing a quiet revolution as AI tools slip into lecture halls and dorm rooms, ostensibly to help students grapple with complex material. The irony, of course, is that the very machines designed to illuminate obscure concepts are now being taught to preserve the very critical thinking those concepts are meant to develop.</p>
+            <br>
+            <h3>Body</h3>
+            <br>
+            <p>Students have embraced AI as a convenient study partner, relying on language models to break down dense theories into bite‑size explanations, generate concise summaries of journal articles, and polish essays with a level of grammatical precision that would make most human editors blush. The result is a steady stream of coursework that looks polished, cites sources correctly, and often arrives before the deadline—much to the delight of time‑pressed undergraduates.</p>
+            <br>
+            <p>Faculty committees, meanwhile, are convening a series of panels and policy drafts to chart a responsible path forward. The prevailing concern is not that AI will replace the professor’s role, but that it might render the traditional “think‑for‑yourself” assignments redundant. Administrators are therefore exploring safeguards such as AI‑usage disclosures, plagiarism‑aware grading rubrics, and optional workshops on “critical engagement with machine‑generated content.”</p>
+            <br>
+            <p>Critics caution that overreliance on these tools could erode the very analytical muscles that higher education seeks to strengthen. They argue that a student who delegates synthesis to an algorithm may graduate with a portfolio of well‑written but shallow arguments, lacking the intellectual rigor that comes from wrestling with ambiguity. Proponents counter that AI, when used responsibly, acts as a cognitive scaffold, allowing learners to allocate more mental bandwidth to higher‑order thinking rather than rote summarization.</p>
+            <br>
+            <p>The debate has settled into a pragmatic rhythm: universities are neither banning AI nor proclaiming it a panacea. Instead, they are experimenting with guidelines that encourage transparency, promote ethical usage, and preserve opportunities for genuine intellectual struggle—recognizing that the future of education will likely be a negotiated coexistence between human curiosity and artificial assistance.</p>
+            <br>
+            <h3>Closing Quote (illustrative and fictional)</h3>
+            <blockquote>“I love that I can ask my AI to turn a 30‑page philosophy text into a ten‑bullet list, then spend the extra time debating whether the list itself is worth debating.” – <em>Fictional student comment</em></blockquote>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
