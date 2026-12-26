@@ -1,0 +1,33 @@
+# candidates.txt
+# ---------------------------------------------------------------
+# This file contains 3 candidate profiles as they would arrive
+# by email — raw, unformatted, and intentionally varied.
+#
+# Profiles are separated by --- on its own line.
+# Your script reads this file automatically.
+# Do not modify this file.
+# ---------------------------------------------------------------
+
+Name: Sophie Bernard
+Current role: Customer Support Manager
+Experience: 3 years managing a support team of 6 people at a SaaS startup
+Skills: conflict resolution, team coordination, CRM tools (Zendesk, HubSpot), English (fluent), French (native)
+Education: Bachelor in Business Administration, Lyon 3 University
+Note: Currently looking for a role with more strategic responsibility. Available immediately.
+
+---
+
+Name: Dr. Amina Osei
+Current role: Hospital Operations Director
+Experience: 15 years in healthcare management, including 6 years as director of a 300-bed hospital in Accra. Led a full digital transformation of patient records. Managed a team of 80 staff and a budget of $4.2M.
+Skills: leadership, budget management, crisis coordination, medical regulations (WHO standards), 4 languages (English, French, Twi, Arabic)
+Education: MD from University of Ghana, MBA from HEC Paris
+Note: Relocating to France in 2 months. Seeking senior management or consulting roles.
+
+---
+
+Name: unknown
+Current role: unknown
+Experience: unknown
+Skills: unknown
+Note: Profile received incomplete. No further information available.
