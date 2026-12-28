@@ -1,0 +1,35 @@
+# clients.txt
+# ---------------------------------------------------------------
+# 3 prospect profiles as they would come from a CRM export.
+# Raw, minimal, intentionally varied.
+# Profiles are separated by --- on its own line.
+# Your script reads this file automatically. Do not modify it.
+# ---------------------------------------------------------------
+
+Company: MediCare Solutions
+Industry: Healthcare
+Size: 120 employees
+Current tools: Excel, paper-based patient records
+Pain point: No centralized patient data system, heavy manual workload
+Contact: Sophie Nguyen, Operations Manager
+Note: Looking for a solution before their Q3 audit.
+
+---
+
+Company: BuildRight Construction
+Industry: Construction
+Size: 340 employees, 12 active sites
+Current tools: WhatsApp groups, printed schedules
+Pain point: No real-time visibility across sites, delays in incident reporting
+Contact: Marcus Osei, Head of Operations
+Note: Evaluated 2 competitors last year. Did not buy. Reasons unknown.
+
+---
+
+Company: unknown
+Industry: unknown
+Size: unknown
+Current tools: unknown
+Pain point: unknown
+Contact: unknown
+Note: Profile received incomplete. No further information available from the CRM.

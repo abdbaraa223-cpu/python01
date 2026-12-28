@@ -1,0 +1,7 @@
+# Sales Skills
+
+## Data vs Invention
+
+Test B included specific details such as the company's name, its 120 employees, and its use of Excel and paper-based patient records. It also mentioned the lack of a centralized patient data system and the heavy manual workload. These details make the email more personal and relevant because they show that we understand the company's actual problems.
+
+Without the instruction "Do not invent any information that is not in the profile", the AI might create false details about the company or the prospect, making the email inaccurate and less trustworthy. 
